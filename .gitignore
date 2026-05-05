@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+faiss_index
+faiss_metadata.pkl
+/tmp/
+*.pdf
+!sample_docs/.gitkeep
+.DS_Store
